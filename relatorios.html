@@ -1,0 +1,52 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatórios</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels" defer></script>
+</head>
+<body>
+    <header class="navbar">
+        <div class="brand">Sistema de Compras</div>
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="usuarios.html">Usuários</a>
+            <a href="produtos.html">Produtos</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="compras.html">Compras</a>
+            <a href="relatorios.html" class="active">Relatórios (Gráfico)</a>
+            <a href="relatorios-tabela.html">Relatórios (Tabela)</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Relatórios</h1>
+
+        <div class="card chart-card">
+            <h2>Volume de Compras por Categoria</h2>
+            <button class="btn-primary" id="gerar_grafico_volume">Gerar Gráfico</button>
+            <p id="resposta_volume" class="chart-status">Clique no botão para renderizar...</p>
+            <div class="chart-wrap">
+                <canvas id="graf_volume"></canvas>
+            </div>
+        </div>
+
+        <div class="card chart-card">
+            <h2>Produtos Críticos</h2>
+            <button class="btn-primary" id="gerar_grafico_criticos">Gerar Gráfico</button>
+            <p id="resposta_criticos" class="chart-status">Clique no botão para renderizar...</p>
+            <div class="chart-wrap">
+                <canvas id="graf_criticos"></canvas>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/config.js"></script>
+    <script src="js/relatorios.js" defer></script>
+</body>
+</html>
+
+
